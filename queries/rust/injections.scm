@@ -1,19 +1,19 @@
 
 ; Yew html! macro -> inject as HTML
-(macro_invocation
-  macro: (identifier) @macro_name
-  (token_tree) @injection.content
-  (#eq? @macro_name "html")
-  (#set! injection.language "html")
-  (#set! injection.include-children))
-
-(macro_invocation
-  macro: (scoped_identifier
-           name: (identifier) @macro_name)
-  (token_tree) @injection.content
-  (#eq? @macro_name "html")
-  (#set! injection.language "html")
-  (#set! injection.include-children))
+;(macro_invocation
+;  macro: (identifier) @macro_name
+;  (token_tree) @injection.content
+;  (#eq? @macro_name "html")
+;  (#set! injection.language "html")
+;  (#set! injection.include-children))
+;
+;(macro_invocation
+;  macro: (scoped_identifier
+;           name: (identifier) @macro_name)
+;  (token_tree) @injection.content
+;  (#eq? @macro_name "html")
+;  (#set! injection.language "html")
+;  (#set! injection.include-children))
 
 (macro_invocation
   macro: [
