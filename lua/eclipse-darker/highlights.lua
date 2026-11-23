@@ -280,8 +280,6 @@ function M.setup()
 	hl(0, "@trait.member.definition", { fg = c.trait_method_decl })
 	hl(0, "@trait.member.definition.rust", { fg = c.trait_method_decl, italic = true })
 	hl(0, "@trait.member.call.rust", { fg = c.method_call, italic = true })
-	hl(0, "@spell.markup", { fg = c.markup })
-	hl(0, "@spell", { fg = c.markup })
 end
 
 return M

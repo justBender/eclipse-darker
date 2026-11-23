@@ -1,7 +1,4 @@
-; Forked from https://github.com/tree-sitter/tree-sitter-rust
-; Copyright (c) 2017 Maxim Sokolov
-; Licensed under the MIT license.
-; Identifier conventions
+ Identifier conventions
 ;(shebang) @keyword.directive
 ;
 ;(identifier) @variable
@@ -531,19 +528,5 @@
 ;  arguments: (arguments
 ;    (array_expression
 ;      (raw_string_literal
-;        (string_content) @string.regexp))))
+;        (string_content) 
 
-(macro_invocation
-  macro: (identifier) @macro_name
-  (token_tree) @injection.content
-  (#eq? @macro_name "html")
-  (#set! injection.language "html")
-  (#set! injection.include-children))
-
-(macro_invocation
-  macro: (scoped_identifier
-    name: (identifier) @macro_name)
-  (token_tree) @injection.content
-  (#eq? @macro_name "html")
-  (#set! injection.language "html")
-  (#set! injection.include-children))

@@ -10,7 +10,7 @@
   alias: (identifier) @local.definition.import)
 
 (use_list
-  (identifier) @local.definition.import) ; use std::process::{Child, Command, Stdio};
+  (identifier) @local.definition.import) 
 
 ; Functions
 (function_item
