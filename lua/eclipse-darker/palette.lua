@@ -22,7 +22,7 @@ return {
 	operator = "#e6e6fa",
 
 	number = "#6897bb",
-	string = "#17c6a3",
+	string2 = "#17c6a3",
 
 	argument = "#79abff",
 	constant = "#9876AA",
@@ -31,7 +31,7 @@ return {
 	local_variable = "#a9b7c6",
 	static_field = "#6da1ab",
 
-	rust_selfType = "#cc6c1d",
+	rust_self_type = "#cc6c1d",
 	rust_self = "#d98eb3",
 
 	abstract_method = "#80f6a7",
@@ -59,5 +59,17 @@ return {
 	html_tag_attribute = "#1eb540",
 	html_string = "#17c6a3",
 	html_string_special_hmtl_url = "#A5C261",
+
 	markup = "#F9FAF4",
+	tag = "#82aaff",
+	attribute = "#c792ea",
+	string = "#c3e88d",
+	text = "#d0d0d0",
+
+	diagnostic_error = "#f38ba8",
+	diagnostic_warn = "#f9e2af",
+	diagnostic_info = "#89b4fa",
+	diagnostic_hint = "#a6e3a1",
+	diagnostic_virtual_text_error = { fg = "#f38ba8", bg = "#2a1f2d" },
+	diagnostic_virtual_text_warn = { fg = "#f9e2af", bg = "#2a271c" },
 }
