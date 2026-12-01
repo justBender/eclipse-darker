@@ -70,6 +70,8 @@ return {
 	diagnostic_warn = "#f9e2af",
 	diagnostic_info = "#89b4fa",
 	diagnostic_hint = "#a6e3a1",
-	diagnostic_virtual_text_error = { fg = "#f38ba8", bg = "#2a1f2d" },
-	diagnostic_virtual_text_warn = { fg = "#f9e2af", bg = "#2a271c" },
+	diagnostic_virtual_text_error_fg = "#f38ba8",
+	diagnostic_virtual_text_error_bg = "#2a1f2d",
+	diagnostic_virtual_text_warn_fg = "#f9e2af",
+	diagnostic_virtual_text_warn_bg = "#2a271c",
 }
