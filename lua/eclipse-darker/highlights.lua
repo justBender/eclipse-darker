@@ -41,6 +41,30 @@ function M.setup()
 		bold = true,
 	})
 
+	-- Floating windows / completion UI
+	hl(0, "Pmenu", { fg = c.fg, bg = c.current_line })
+	hl(0, "PmenuSel", { fg = c.selection_fg, bg = c.selection_bg })
+	hl(0, "PmenuSbar", { bg = c.search_result })
+	hl(0, "PmenuThumb", { bg = c.line_number })
+	hl(0, "FloatBorder", { fg = c.line_number, bg = c.bg })
+
+	-- Search highlighting
+	hl(0, "Substitute", { fg = c.fg, bg = c.find_scope })
+
+	-- Fold / diff
+	hl(0, "Folded", { fg = c.muted, bg = c.current_line })
+	hl(0, "DiffAdd", { fg = c.inherited_field, bg = c.current_line })
+	hl(0, "DiffChange", { fg = c.find_scope, bg = c.current_line })
+	hl(0, "DiffDelete", { fg = c.error, bg = c.current_line })
+	hl(0, "DiffText", { fg = c.selection_fg, bg = c.search })
+
+	-- Common UI
+	hl(0, "SignColumn", { bg = c.bg })
+	hl(0, "FoldColumn", { fg = c.line_number, bg = c.bg })
+	hl(0, "WinSeparator", { fg = c.line_number, bg = c.bg })
+	hl(0, "StatusLine", { fg = c.fg, bg = c.current_line })
+	hl(0, "StatusLineNC", { fg = c.muted, bg = c.current_line })
+
 	-- Status / diagnostics
 	hl(0, "Error", { fg = c.error })
 	hl(0, "ErrorMsg", { fg = c.error })
