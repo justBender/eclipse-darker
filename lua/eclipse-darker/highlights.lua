@@ -225,5 +225,13 @@ function M.setup()
 	hl(0, "@type.rust", { fg = c.class })
 
 	hl(0, "@namespace", { fg = c.class })
+	hl(0, "@lsp.type.enumMember", { fg = c.enum_member })
+	-- html
+
+	hl(0, "@constant.html", { fg = c.html_constant, italic = true })
+	hl(0, "@string.html", { fg = c.html_string })
+	hl(0, "@tag.html", { fg = c.html_tag })
+	hl(0, "@tag.attribute.html", { fg = c.html_tag_attribute })
+	hl(0, "@string.special.html.url", { fg = c.html_string_special_hmtl_url })
 end
 return M
