@@ -250,7 +250,7 @@ function M.setup()
 	hl(0, "@lsp.type.namespace", { fg = c.local_variable })
 	--
 	hl(0, "@lsp.type.selfKeyword.rust", { fg = c.rust_self, bold = true })
-	hl(0, "@lsp.type.selfTypeKeyword.rust", { fg = c.rust_selfType, bold = true })
+	hl(0, "@lsp.type.selfTypeKeyword.rust", { fg = c.rust_self_type, bold = true })
 	hl(0, "@lsp.type.builtinType.rust", { fg = c.keyword, bold = true })
 	hl(0, "@lsp.type.macro.rust", { fg = c.macro })
 	hl(0, "@lsp.type.procMacro.rust", { fg = c.macro })

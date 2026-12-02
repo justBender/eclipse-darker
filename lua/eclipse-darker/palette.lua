@@ -55,15 +55,15 @@ return {
 	proc_macro = "#a0a0a0",
 
 	html_constant = "#A9B7C6",
-	html_tag = "#A9B7C6",
-	html_tag_attribute = "#1eb540",
-	html_string = "#17c6a3",
+	-- html_tag = "#A9B7C6",
+	-- html_tag_attribute = "#1eb540",
+	-- html_string = "#17c6a3",
 	html_string_special_hmtl_url = "#A5C261",
 
 	markup = "#F9FAF4",
-	tag = "#82aaff",
-	attribute = "#c792ea",
-	string = "#c3e88d",
+	html_tag = "#82aaff",
+	html_tag_attribute = "#c792ea",
+	html_string = "#c3e88d",
 	text = "#d0d0d0",
 
 	diagnostic_error = "#f38ba8",
