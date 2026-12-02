@@ -276,7 +276,7 @@ function M.setup()
 	hl(0, "@lsp.typemod.variable.declaration.rust", { fg = c.local_variable })
 	hl(0, "@lsp.typemod.struct.declaration.rust", { fg = c.class })
 	hl(0, "@lsp.typemod.derive.defaultLibrary.rust", { fg = c.interface })
-	hl(0, "@lsp.typemod.string.macro.rust", { fg = c.string })
+	hl(0, "@lsp.typemod.string.rust", { fg = c.string })
 	--
 	hl(0, "@lsp.mod.abstract", { fg = c.abstract_method })
 	hl(0, "@lsp.mod.deprecated", { fg = c.muted, strikethrough = true })

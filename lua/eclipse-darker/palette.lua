@@ -22,7 +22,7 @@ return {
 	operator = "#e6e6fa",
 
 	number = "#6897bb",
-	string2 = "#17c6a3",
+	string = "#17c6a3",
 
 	argument = "#79abff",
 	constant = "#9876AA",
