@@ -282,5 +282,30 @@ function M.setup()
 	hl(0, "@lsp.mod.abstract", { fg = c.abstract_method })
 	hl(0, "@lsp.mod.deprecated", { fg = c.muted, strikethrough = true })
 	hl(0, "@lsp.mod.crateRoot.rust", { fg = c.interface })
+	-- Rust / trait-specific captures
+	hl(0, "@trait", { fg = c.interface })
+	hl(0, "@trait.definition", { fg = c.interface })
+	hl(0, "@trait.definition.rust", { fg = c.interface })
+	hl(0, "@trait.function.definition", { fg = c.method_decl })
+	hl(0, "@trait.method.definition", { fg = c.trait_method_decl, italic = true })
+	hl(0, "@trait.impl.function.definition", { fg = c.trait_function_decl, italic = true })
+	hl(0, "@trait.impl.method.definition", { fg = c.trait_method_decl, italic = true })
+	--
+	hl(0, "@function.definition", { fg = c.free_function_decl })
+	hl(0, "@function.definition.rust", { link = "@function.definition" })
+	--
+	hl(0, "@associated.function.definition", { fg = c.trait_function_decl, italic = true })
+	hl(0, "@associated.function.definition.rust", { fg = c.trait_function_decl, italic = true })
+	--
+	hl(0, "@method.definition", { fg = c.method_decl })
+	hl(0, "@method.definition.rust", { fg = c.method_decl, italic = false })
+	--
+	hl(0, "@function.call.rust", { fg = c.free_function_call })
+	hl(0, "@function.method.call.rust", { fg = c.method_call, italic = true })
+	hl(0, "@method.call.rust", { fg = c.method_call, italic = true })
+	--
+	hl(0, "@trait.member.definition", { fg = c.trait_method_decl })
+	hl(0, "@trait.member.definition.rust", { fg = c.trait_method_decl, italic = true })
+	hl(0, "@trait.member.call.rust", { fg = c.method_call, italic = true })
 end
 return M
