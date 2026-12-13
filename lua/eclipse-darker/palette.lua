@@ -1,7 +1,7 @@
 return {
 
 	-- bg = "#1b0a44",
-	bg = "#e4eeed",
+	bg = "#28293f",
 	current_line = "#2B2D30",
 	fg = "#cccccc",
 	line_number = "#454B4E",
