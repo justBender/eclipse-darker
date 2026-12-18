@@ -23,7 +23,7 @@ return {
 	operator = "#e6e6fa",
 
 	number = "#6897bb",
-	string = "#c3e88d",
+	string = "#17c6a3",
 
 	argument = "#79abff",
 	constant = "#9876AA",
@@ -58,7 +58,7 @@ return {
 	html_constant = "#A9B7C6",
 	-- html_tag = "#A9B7C6",
 	-- html_tag_attribute = "#1eb540",
-	-- html_string = "#17c6a3",
+	html_string = "#17c6a3",
 	html_string_special_hmtl_url = "#A5C261",
 
 	markup = "#F9FAF4",
